@@ -49,6 +49,14 @@ An Indian retail sales analytics project developed using Advanced Excel.
 - **GitHub:** https://github.com/sahilpal305
 - **LinkedIn:** Visit my LinkedIn profile through my GitHub profile.
 
+## 📊 Project Preview
+
+### Indian Retail Sales Analytics Dashboard
+
+![Indian Retail Sales Dashboard](https://raw.githubusercontent.com/sahilpal305/Indian-retail-sales-analytics/main/Project%20dashboard.PNG)
+
+[View Project on GitHub](https://github.com/sahilpal305/Indian-retail-sales-analytics)
+
 ---
 
 ⭐ Thanks for visiting my profile! Feel free to explore my projects and connect with me.
