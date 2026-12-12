@@ -88,6 +88,30 @@ An Indian retail sales analytics project developed using Advanced Excel.
 
 ### 🔧 Tools & Platforms
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## 🚀 Featured Projects
+
+### 📊 Indian Retail Sales Analytics Dashboard
+
+**Tools:** Advanced Excel | Pivot Tables | Power Query | Charts | Data Analysis
+
+An interactive Indian Retail Sales Dashboard designed to analyze business performance, revenue, profitability, regional sales and monthly trends.
+
+**Key Features:**
+- Revenue and profit analysis in Indian Rupees (₹).
+- Interactive KPI dashboard.
+- Monthly revenue and profit trend analysis.
+- Category-wise sales performance.
+- Region-wise profitability analysis.
+- Business insights and forecasting.
+
+**Project Files:**
+
+📥 [Download Excel Dashboard](./Indian_Retail_Sales_Analytics_Advanced%20Project.xlsx)
+
+🖼️ [View Dashboard Preview](./Project%20dashboard.PNG)
+
+🔗 [View GitHub Repository](https://github.com/sahilpal305/Indian-retail-sales-analytics)
 ---
 
 ⭐ Thanks for visiting my profile! Feel free to explore my projects and connect with me.
