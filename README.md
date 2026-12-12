@@ -1,16 +1,54 @@
-## Hi there 👋
+# Hi 👋, I'm Sahil Pal
 
-<!--
-**sahilpal305/sahilpal305** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Python | SQL | Advanced Excel | Power BI
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm an aspiring Data Analyst passionate about transforming raw data into meaningful insights and helping businesses make data-driven decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 📊 Interested in Data Analytics and Business Intelligence.
+- 🐍 Learning and working with Python and SQL.
+- 📈 Building interactive dashboards using Advanced Excel and Power BI.
+- 🔍 Interested in data cleaning, visualization and business insights.
+- 🌱 Continuously improving my analytical and technical skills.
+
+## 🛠️ Technical Skills
+
+- **Programming:** Python
+- **Database:** SQL, MySQL
+- **Data Analysis:** Microsoft Excel, Pivot Tables, Power Query
+- **Visualization:** Power BI, Excel Dashboards
+- **Other Skills:** Data Cleaning, Data Visualization, KPI Reporting
+
+## 📂 Featured Projects
+
+### 1. Indian Retail Sales Analytics Dashboard
+
+An Indian retail sales analytics project developed using Advanced Excel.
+
+**Key Features:**
+- Revenue and profit analysis in Indian Rupees (₹).
+- Monthly sales and profit trends.
+- Category-wise revenue analysis.
+- Region-wise profit comparison.
+- Interactive dashboard and business KPIs.
+
+🔗 [View Project Repository](https://github.com/sahilpal305/Indian-retail-sales-analytics)
+
+📥 [Download Excel Dashboard](https://github.com/sahilpal305/Indian-retail-sales-analytics/raw/refs/heads/main/Indian_Retail_Sales_Analytics_Advanced%20Project.xlsx)
+
+## 🎯 Current Goals
+
+- Strengthen Python and SQL skills.
+- Develop advanced Power BI dashboards.
+- Work on real-world data analytics projects.
+- Build a strong Data Analytics portfolio.
+
+## 🤝 Connect With Me
+
+- **GitHub:** https://github.com/sahilpal305
+- **LinkedIn:** Visit my LinkedIn profile through my GitHub profile.
+
+---
+
+⭐ Thanks for visiting my profile! Feel free to explore my projects and connect with me.
