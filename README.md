@@ -57,6 +57,14 @@ An Indian retail sales analytics project developed using Advanced Excel.
 
 [View Project on GitHub](https://github.com/sahilpal305/Indian-retail-sales-analytics)
 
+
+## 📈 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sahilpal305&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sahilpal305&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=sahilpal305&theme=tokyonight)
 ---
 
 ⭐ Thanks for visiting my profile! Feel free to explore my projects and connect with me.
