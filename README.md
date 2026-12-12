@@ -107,9 +107,9 @@ An interactive Indian Retail Sales Dashboard designed to analyze business perfor
 
 **Project Files:**
 
-📥 [Download Excel Dashboard](./Indian_Retail_Sales_Analytics_Advanced%20Project.xlsx)
+[📥 Download Excel Dashboard](./Indian_Retail_Sales_Analytics_Advanced%20Project.xlsx)
 
-🖼️ [View Dashboard Preview](./Project%20dashboard.PNG)
+[🖼️ View Dashboard Preview](./Project%20dashboard.PNG)
 
 🔗 [View GitHub Repository](https://github.com/sahilpal305/Indian-retail-sales-analytics)
 ---
